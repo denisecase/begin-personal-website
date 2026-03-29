@@ -10,7 +10,7 @@
     "cross-env": "^7.0.0"
   },
   "dependencies": {
-    "@architect/sandbox": "^2.0.1",
+    "@architect/sandbox": "^9.0.0",
     "@begin/data": "^1.2.3",
     "tap-spec": "^5.0.0",
     "tape": "^5.0.1",
